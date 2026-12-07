@@ -27,7 +27,7 @@ const showreels = [
     { id: 1, src: '/videos/iyed1.mp4', title: 'Interview Post' },
     { id: 2, src: '/videos/iyed2.mp4', title: 'Creative Edit' },
     { id: 3, src: '/videos/iyed3.mp4', title: 'Motion Graphic' },
-    { id: 4, src: '/videos/iyed4.mp4', title: 'Interview Pt'   },
+    { id: 4, src: '/videos/iyed4.mp4', title: 'Interview Pt' },
     { id: 5, src: '/videos/iyed5.mp4', title: 'Interview Post' }
 ];
 
