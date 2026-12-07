@@ -39,7 +39,7 @@ export default function Navbar() {
                 transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1], delay: 0.5 }}
             >
                 <div className="nav__logo" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
-                    IYED
+                    IYED ZIDANI 
                 </div>
 
                 <ul className="nav__links">

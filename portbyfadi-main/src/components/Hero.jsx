@@ -63,16 +63,20 @@ export default function Hero() {
 
                 <h1 className="hero__name">
                     {nameLetters.map((letter, i) => (
-                        <motion.span
-                            key={i}
-                            variants={letterAnim}
-                            initial="hidden"
-                            animate="visible"
-                            custom={i}
-                            style={{ display: 'inline-block' }}
-                        >
-                            {letter === ' ' ? '\u00A0' : letter}
-                        </motion.span>
+                        letter === '\n' ? (
+                            <br key={i} />
+                        ) : (
+                            <motion.span
+                                key={i}
+                                variants={letterAnim}
+                                initial="hidden"
+                                animate="visible"
+                                custom={i}
+                                style={{ display: 'inline-block' }}
+                            >
+                                {letter === ' ' ? '\u00A0' : letter}
+                            </motion.span>
+                        )
                     ))}
                 </h1>
 

@@ -11,7 +11,7 @@ const translations = {
     },
     hero: {
         greeting: 'Hello, I\'m',
-        name: 'IYED',
+        name: 'IYED\nZIDANI',
         role: 'Video Editor',
         roleAnd: '&',
         role2: '3D Designer',
